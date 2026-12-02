@@ -1,0 +1,12 @@
+{
+  "name": "wix-automator-portable",
+  "version": "4.0.0",
+  "private": true,
+  "description": "Wix Automator portable runtime. start.bat/start.sh download Node + install these deps on first run.",
+  "dependencies": {
+    "better-sqlite3": "11.10.0",
+    "nodemailer": "^8.0.7",
+    "supports-color": "^11.0.0",
+    "sharp": "^0.35.2"
+  }
+}
